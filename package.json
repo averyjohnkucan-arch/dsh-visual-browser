@@ -61,7 +61,8 @@
     "registry": "https://registry.npmjs.org/"
   },
   "engines": {
-    "node": ">=22.13.0"
+    "node": ">=22.13.0",
+    "dsh": "*"
   },
   "license": "MIT",
   "author": "RestRegular",
